@@ -1,0 +1,36 @@
+/*Mobile*/
+.countainer {
+ display: grid;
+ grid-template-areas: 
+ "header" 
+ "nav"
+ "isi"
+ "ads"
+ "footer";
+ grid-template-rows: auto auto 1fr auto auto ;
+ min-height: 100vh;
+}
+/*Tab*/
+@media screen and (min-width:768px) {
+.countainer {
+    grid-template-areas:
+    "header header"
+    "nav isi"    
+    "ads ads"
+    "footer footer";
+    grid-template-rows: auto 1fr auto auto;
+    grid-template-columns: 200px 1fr;
+}
+}
+/*desktop*/
+@media screen and (min-width:1024px) {
+    .countainer {
+        grid-template-areas:
+        "header header header"
+        "nav isi ads"
+        "footer footer footer";
+        grid-template-rows: auto 1fr auto;
+        grid-template-columns: 200px 1fr 200px;
+    }
+    
+}
